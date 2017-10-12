@@ -55,6 +55,8 @@ Look closely. The tiny doneToday function flips our <DisplayCommitment> componen
 I am going to try and find that "tiny doneToday function "
 
 All the necessary styling is already in our global theme and we turn it on by changing the styleName passed to <CircleButton>.
+
+
 ![](http://olavea.com/wp-content/uploads/2017/10/commit_wesbos_2017_oct_html_—_CommitApp-code-eksempel-2-600x220.jpg)
 
 
