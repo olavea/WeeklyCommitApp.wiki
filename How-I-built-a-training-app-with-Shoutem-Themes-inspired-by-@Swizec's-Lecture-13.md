@@ -1,7 +1,7 @@
 Starting out building a training app 
 Never built an app before so this will be fun!
 
-Inspired by @Swizec's Lecture 13 and [the Commit app by Nathan Barry.](https://www.producthunt.com/posts/commit) With Shoutem Themes.
+Inspired by [@Swizec](https://github.com/Swizec)'s Lecture 13 and [the Commit app by Nathan Barry.](https://www.producthunt.com/posts/commit) With [Shoutem Themes](https://www.shoutem.com/).
 
 One of my favorite iPad apps is the Commit app by Nathan Barry. I love its simplicity and I use it every day for work and home commitments. I want disabled skiers in Norway to be able to use it for weekly training so I will need to make some changes. Let's see...
 
