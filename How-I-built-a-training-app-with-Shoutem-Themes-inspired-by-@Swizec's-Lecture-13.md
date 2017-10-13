@@ -17,8 +17,8 @@ Here’s the React Native boilerplate I need to get started:
     `$ react-native link`
 
 
-That gives me the needed dependencies: Shoutem libs for styling, Lodash for data wrangling, Redux for state.
-I also need to create a src/ and src/img directory.
+That gives me the needed dependencies: Shoutem libs for styling (will I need to install those? Buy them?), Lodash for data wrangling, Redux for state ("state" has something to do with storage of data, but on peoples device then? Or what?)
+I also need to create a src/ and src/img directory. ("mkdir src" means "make directory source" I guess?)
 
     `$ mkdir src`
     `$ mkdir src/img`
