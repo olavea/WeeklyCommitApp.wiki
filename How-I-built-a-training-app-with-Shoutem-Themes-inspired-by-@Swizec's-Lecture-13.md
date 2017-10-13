@@ -29,7 +29,8 @@ Last boilerplate step is to gut index.ios.js and index.android.js and make the m
 
 ![](http://olavea.com/wp-content/uploads/2017/10/commit_wesbos_2017_oct_html_—_CommitApp-code-eksempel-1.jpg)
 
-Now let’s build that <App />
+Now let’s build that
+     `<App />`
 
 ##Design 3 beautiful screens
 Our app consists of 2 screens:
